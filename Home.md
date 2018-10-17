@@ -13,7 +13,7 @@ ______
 Code and run mission in a glance
 
 ## Installing volons:
-use `npm i volons` to install Volons in your nodejs application.
+use `npm i volons` to install Volons in your nodejs application. 
 Get started with a new RPAS project:
 ```shell
 mkdir newRpasProject
