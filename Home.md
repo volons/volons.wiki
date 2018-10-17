@@ -17,10 +17,12 @@ Code and run mission in a glance
 ## Installing volons:  npm i volons
 Use Volons as a node module, [this repository]() hosts everything you need to start coding RPAS with javascript.
 Get started with a new RPAS project:
-	mkdir newRpasProject
-	cd newRpasProject
-	npm i volons
-	touch index.js
+```
+mkdir newRpasProject
+cd newRpasProject
+npm i volons
+touch index.js
+```
 
 ## Coding mission: const mission = new Volons.mission();
 This javascript sample commes from [getstarted folder](). 
@@ -49,19 +51,22 @@ Docker compose start every thing to test and run your code:
 - MAVLink simulator
 Get volons' docker from [dockerhub page]() to run separately.
 The simplest way to test your code is to run:
-	docker run volons
+```
+docker run volons
+```
 
 ## Run code
 Export env to connect the control station:
-	export CONTROLSTATION=[DOCKER_IP]
+```
+export CONTROLSTATION=[DOCKER_IP]
+```
 then run mission:
-	node index.js
+```
+node index.js
+```
 
 ## Monitor 
-use web application to monitor your mission
-	open http://localhost:42421 and monitor mission and UAV.
-
-Usefull feature: Click the map to copy GPS location to clipboard.
+open [http://localhost:42421]() and monitor mission and UAV.
 
 ### Documentation
 - [Architechure]()
