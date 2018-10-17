@@ -1,9 +1,5 @@
-# ALPHA VERSION
-# THIS IS WHAT WE ARE BUILDING
-
 # Volons
-_Start coding for UAVs_
-
+*Start coding for RPAS*
 Open source software to connect and run your RPAS system.
 
 ## Main components
