@@ -54,18 +54,13 @@ The simplest way to test your code is to run:
 docker run volons
 ```
 
-## Run code
-Export env to connect the control station:
+## Run / monitor
+Export env to connect the control station. Open monitor web application and run mission.
 ```
+open http://[DOCKER_IP]:42421]()
 export CONTROLSTATION=[DOCKER_IP]
-```
-then run mission:
-```
 node index.js
 ```
-
-## Monitor 
-open [http://localhost:42421]() and monitor mission and UAV.
 
 ### Documentation
 - [Architechure]()
