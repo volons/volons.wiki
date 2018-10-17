@@ -1,5 +1,4 @@
 # Volons
-***Start coding for RPAS***
 > Open source software to connect and run your RPAS system.
 
 ## Main components
