@@ -12,8 +12,8 @@ ______
 
 Code and run mission in a glance
 
-## Installing volons:  npm i volons
-Use Volons as a node module, [this repository]() hosts everything you need to start coding RPAS with javascript.
+## Installing volons:
+use `npm i volons` to install Volons in your nodejs application.
 Get started with a new RPAS project:
 ```
 mkdir newRpasProject
