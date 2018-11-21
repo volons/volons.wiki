@@ -39,10 +39,10 @@ sampleMission.land( 20 );
 sampleMission.on( 'end', ( vehicle ) => {
     console.log( 'Mission endded, list photos:' );
 
-    const fileInfos = vehicle.rootDirectory.ls( '*.jpg' );
+    const fileInfos = vehicle.fs.ls( '*.jpg' );
     for ( let i = fileInfos.length; i > 0; --i ) {
         const file = fs.createWriteStream( `~/Desktop/${ fileInfo[ i ].filename }` );
-        fileInfos[ i ].download( blob => {
+        vehicle.fs.download( fileInfos[ i ], blob => {
             blob.pipe( file );
             file.on( 'finish', () => {
                 console.log( `- ${ fileInfo[ i ].filename } (${ fileInfo[i].size }) downloaded` );
