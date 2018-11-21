@@ -26,7 +26,7 @@ sampleMission.orbit( {
   radius: 180,
   nbWaypoints: 12,
   rotate: 239,
-  event: () => {
+  forEachWaypoint: () => {
     mission.photo();
   } } );
 
