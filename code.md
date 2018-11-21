@@ -39,13 +39,13 @@ sampleMission.land( 20 );
 sampleMission.on( 'end', ( vehicle ) => {
     console.log( 'Mission endded, list photos:' );
 
-    const fileInfos = vehicle.fs.ls( '*.jpg' );
-    for ( let i = fileInfos.length; i > 0; --i ) {
-        const file = fs.createWriteStream( `~/Desktop/${ fileInfo[ i ].filename }` );
-        vehicle.fs.download( fileInfos[ i ], blob => {
+    const files = vehicle.fs.ls( '*.jpg' );
+    for ( let i = files.length; i > 0; --i ) {
+        const file = fs.createWriteStream( `~/Desktop/${ files[ i ].filename }` );
+        vehicle.fs.download( files[ i ], blob => {
             blob.pipe( file );
             file.on( 'finish', () => {
-                console.log( `- ${ fileInfo[ i ].filename } (${ fileInfo[i].size }) downloaded` );
+                console.log( `- ${ files[ i ].filename } (${ files[i].size }) downloaded` );
                 file.close();
             } );
         } );
