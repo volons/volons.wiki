@@ -12,8 +12,8 @@ const ControlStation = require( 'volons' ).ControlStation;
 
 // Create a new Mission
 const sampleMission = new Mission( {
-  name: 'Around le Mont-St-Michel',
-  description: 'Orbit mission arround Le Mont-St-Michel',
+    name: 'Around le Mont-St-Michel',
+    description: 'Orbit mission arround Le Mont-St-Michel',
 } );
 
 // Set mission instructions
