@@ -18,7 +18,10 @@ ControlStation works as cloud ready multi-uav ground station. Connect drones to 
 Volons provide a 'Simple and Stupid' web application to view what's going on ConstrolStation.
 
 ### Javascript API
-Manage drones from your System using Javascript and the volons npm.
+Manage drones from your System using Javascript.
+
+### Simulator
+Simulator comes as a Docker file to test Javascript API.
 
 ## Installing volons:
 use `npm i volons` to install Volons in your nodejs application. 
