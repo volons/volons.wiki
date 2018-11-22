@@ -4,15 +4,21 @@ ______
 # Volons
 > Open source software to connect and run your RPAS system.
 
-![Image of Volons Archi](./assets/images/archi.png)
+![Archi Volons](https://github.com/volons/volons/wiki/assets/images/Archi.png)
 
 ## Main components
-- vehicles DJI / Px4
-- control station 
-- web monitoring
-- Javascript API as a npm package
 
-Code and run mission in a glance
+### vehicles DJI / Px4
+Volons provide piece of software to connect with DJI as an Android Mobile native application (JAVA), and a MAVRos Mavlink proxy for open source flight controller like PX4, Arducoper and much more.
+
+### ControlStation 
+ControlStation works as cloud ready multi-uav ground station. Connect drones to run javascript mission.
+
+### Monitor
+Volons provide a 'Simple and Stupid' web application to view what's going on ConstrolStation.
+
+### Javascript API
+Manage drones from your System using Javascript and the volons npm.
 
 ## Installing volons:
 use `npm i volons` to install Volons in your nodejs application. 
