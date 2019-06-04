@@ -1,7 +1,6 @@
 __WORK IN PROGESS__: This WIKI isn't up to date. We are working on...
 ***
 
-# Volons
 > Open source software to connect and run your RPAS system.
 
 ![Archi Volons](https://github.com/volons/volons/wiki/assets/images/Archi.png)
