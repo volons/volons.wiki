@@ -72,13 +72,3 @@ open http://[DOCKER_IP]:42421]()
 export CONTROLSTATION=[DOCKER_IP]
 node index.js
 ```
-
-### Documentation
-- [Architechure]()
-- [Dockers]()
-- [Javascript API]()
-- [Code samples]()
-- [Vehicle MAVRos]()
-- [Vehicle DJI]()
-- [Control Station]()
-- [Monitor]()
